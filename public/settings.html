@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TaskFlow Settings</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-square-check"></i>
+        <span>TaskFlow</span>
+    </div>
+
+    <ul>
+
+        <li onclick="window.location.href='dashboard.html'">
+            <i class="fa-solid fa-house"></i>
+            Dashboard
+        </li>
+
+        <li onclick="window.location.href='mytasks.html'">
+            <i class="fa-solid fa-list-check"></i>
+            My Tasks
+        </li>
+
+        <li onclick="window.location.href='addtask.html'">
+            <i class="fa-solid fa-plus"></i>
+            Add Task
+        </li>
+
+        <li onclick="window.location.href='calendar.html'">
+            <i class="fa-solid fa-calendar"></i>
+            Calendar
+        </li>
+
+        <li class="active">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+        </li>
+
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+
+        <div>
+            <h1>⚙️ Settings</h1>
+            <p>Manage your account and preferences.</p>
+        </div>
+
+    </div>
+
+    <!-- Profile -->
+
+    <div class="card">
+
+        <div class="card">
+
+    <h2>👤 Profile Information</h2>
+    <div style="text-align:center; margin-bottom:20px;">
+
+<img
+src="https://ui-avatars.com/api/?name=User&background=6c63ff&color=fff&size=128"
+style="
+width:90px;
+height:90px;
+border-radius:50%;
+">
+
+</div>
+
+    <input
+    type="hidden"
+    id="userId">
+
+    <label>Name</label>
+
+    <input
+    type="text"
+    id="userName">
+
+    <br><br>
+
+    <label>Email</label>
+
+    <input
+    type="email"
+    id="userEmail">
+
+    <br><br>
+
+    <button onclick="updateProfile()">
+        Save Profile
+    </button>
+
+</div>
+
+<div class="card">
+
+    <h2>🔒 Change Password</h2>
+
+    <input
+    type="password"
+    id="newPassword"
+    placeholder="Enter New Password">
+
+    <br><br>
+
+    <button onclick="changePassword()">
+        Change Password
+    </button>
+
+</div>
+
+        <p>
+            <strong>Name:</strong>
+            <span id="userName"></span>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            <span id="userEmail"></span>
+        </p>
+
+    </div>
+
+    <br>
+
+    <!-- Statistics -->
+
+    <div class="card">
+
+        <h2>📊 Account Statistics</h2>
+
+        <div class="stats-grid">
+
+    <div class="stat-box">
+        <h3>Total Tasks</h3>
+        <h1 id="totalTasks">0</h1>
+    </div>
+
+    <div class="stat-box">
+        <h3>Pending</h3>
+        <h1 id="pendingTasks">0</h1>
+    </div>
+
+    <div class="stat-box">
+        <h3>In Progress</h3>
+        <h1 id="progressTasks">0</h1>
+    </div>
+
+    <div class="stat-box">
+        <h3>Completed</h3>
+        <h1 id="completedTasks">0</h1>
+    </div>
+
+</div>
+    </div>
+
+    <br>
+
+    <!-- Logout -->
+
+    <div class="card">
+
+        <h2>🚪 Logout</h2>
+
+        <button
+onclick="logout()"
+class="logout-btn">
+
+🚪 Logout
+
+</button>
+
+    </div>
+
+</div>
+
+</div>
+
+<script src="settings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TaskFlow Register</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <div class="logo">
+            <i class="fa-solid fa-square-check"></i>
+            TaskFlow
+        </div>
+
+        <h1>
+            Get things done,
+            <span>together.</span>
+        </h1>
+
+        <p>
+            Create tasks, stay organized and
+            boost your productivity every day.
+        </p>
+
+        <img
+        src="images/register-illustration.png"
+        alt="TaskFlow">
+
+        <div class="security-box">
+            <i class="fa-solid fa-shield-heart"></i>
+
+            <div>
+                <h4>Your data is safe with us</h4>
+                <p>Industry standard security.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="icon-box">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <h2>Create Account</h2>
+
+        <p class="subtitle">
+            Join TaskFlow and start managing
+            your tasks efficiently.
+        </p>
+
+        <form>
+
+            <label>Full Name</label>
+            <input
+            type="text"
+            id="name"
+            placeholder="Enter your full name">
+
+            <label>Email Address</label>
+            <input
+            type="email"
+            id="email"
+            placeholder="Enter your email">
+
+            <label>Password</label>
+            <input
+            type="password"
+            id="password"
+            placeholder="Create a password">
+
+            <label>Confirm Password</label>
+            <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm password">
+
+            <button
+            type="button"
+            class="register-btn"
+            onclick="registerUser()">
+                Create Account
+            </button>
+
+        </form>
+
+        <div class="divider">
+            <span>or</span>
+        </div>
+
+        <button class="google-btn">
+            <i class="fa-brands fa-google"></i>
+            Sign up with Google
+        </button>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

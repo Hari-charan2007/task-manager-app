@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-square-check"></i>
+            <span>TaskFlow</span>
+        </div>
+
+        <ul>
+
+    <li class="active">
+    <i class="fa-solid fa-house"></i>
+    Dashboard
+</li>
+
+    <li onclick="window.location.href='mytasks.html'">
+    <i class="fa-solid fa-list-check"></i>
+    My Tasks
+</li>
+
+    <li onclick="window.location.href='addtask.html'">
+        <i class="fa-solid fa-plus"></i>
+        Add Task
+    </li>
+
+    <li onclick="window.location.href='calendar.html'">
+    <i class="fa-solid fa-calendar"></i>
+    Calendar
+</li>
+    <li>
+        <li onclick="window.location.href='settings.html'">
+    <i class="fa-solid fa-gear"></i>
+    Settings
+</li>
+
+</ul>
+<div class="user-profile">
+
+    <h4 id="userName"></h4>
+
+    <p id="userEmail"></p>
+
+</div>
+<div class="logout-btn"
+onclick="logout()">
+
+    <i class="fa-solid fa-right-from-bracket"></i>
+
+    Logout
+
+</div>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main">
+
+        <div class="topbar">
+
+            <div>
+                <h1 id="welcomeUser"></h1>
+                <p>Here's what's happening with your tasks today.</p>
+            </div>
+
+        </div>
+
+        <!-- Statistics Cards -->
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <h1 id="totalTasks">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <h1 id="pendingTasks">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>In Progress</h3>
+                <h1 id="progressTasks">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h1 id="completedTasks">0</h1>
+            </div>
+
+        </div>
+
+        <!-- Tasks Table -->
+
+        <div class="table-box">
+
+            <h2>Recent Tasks</h2>
+
+            <table>
+
+                <thead>
+    <tr>
+        <th>Task Title</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+</thead>
+
+                <tbody id="taskTable">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+<script>
+
+document.getElementById("userName").innerText =
+localStorage.getItem("userName");
+
+document.getElementById("userEmail").innerText =
+localStorage.getItem("userEmail");
+
+function logout(){
+
+    localStorage.clear();
+
+    window.location.href =
+    "login.html";
+
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TaskFlow Login</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left-panel">
+
+        <div class="logo">
+            <i class="fa-solid fa-square-check"></i>
+            TaskFlow
+        </div>
+
+        <h1>
+            Welcome
+            Back! 👋
+        </h1>
+
+        <p>
+            Login to continue organizing your
+            tasks and boost your productivity.
+        </p>
+
+        <img
+        src="images/register-illustration.png"
+        alt="TaskFlow">
+
+        <div class="security-box">
+            <i class="fa-solid fa-quote-left"></i>
+
+            <div>
+                <h4>The secret of getting ahead</h4>
+                <p>is getting started.</p>
+                <p>- Mark Twain</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="icon-box">
+            <i class="fa-solid fa-lock"></i>
+        </div>
+
+        <h2>Welcome Back!</h2>
+
+        <p class="subtitle">
+            Login to your account and continue your journey.
+        </p>
+
+        <form onsubmit="return false;">
+
+            <label>Email Address</label>
+
+            <input
+            type="email"
+            id="loginEmail"
+            placeholder="Enter your email address">
+
+            <label>Password</label>
+
+            <input
+            type="password"
+            id="loginPassword"
+            placeholder="Enter your password">
+
+            <button
+            type="button"
+            class="register-btn"
+            onclick="loginUser()">
+
+                Login
+
+            </button>
+
+        </form>
+
+        <div class="divider">
+            <span>or</span>
+        </div>
+
+        <button class="google-btn">
+            <i class="fa-brands fa-google"></i>
+            Login with Google
+        </button>
+
+        <p class="login-link">
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

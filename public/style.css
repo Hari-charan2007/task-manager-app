@@ -1,0 +1,185 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f5fb;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:1200px;
+    max-width:100%;
+    display:flex;
+    border-radius:30px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 20px 50px rgba(0,0,0,0.1);
+}
+
+.left-panel{
+    width:45%;
+    padding:50px;
+    color:white;
+
+    background:
+    linear-gradient(
+    135deg,
+    #5B6DFF,
+    #A64DFF,
+    #5BB8FF
+    );
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+}
+
+.left-panel h1{
+    margin-top:50px;
+    font-size:60px;
+    line-height:1.2;
+}
+
+.left-panel span{
+    color:#FFD54F;
+}
+
+.left-panel p{
+    margin-top:20px;
+    font-size:22px;
+}
+
+.left-panel img{
+    width:100%;
+    margin-top:40px;
+}
+
+.security-box{
+    margin-top:30px;
+    background:white;
+    color:#333;
+    padding:20px;
+    border-radius:20px;
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.right-panel{
+    width:55%;
+    padding:60px;
+}
+
+.icon-box{
+    width:80px;
+    height:80px;
+    background:#f1f1ff;
+    border-radius:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:35px;
+    color:#7B4DFF;
+
+    margin:auto;
+}
+
+.right-panel h2{
+    text-align:center;
+    margin-top:20px;
+    font-size:45px;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+    margin-bottom:30px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin:10px 0;
+    font-weight:600;
+}
+
+input{
+    padding:16px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    margin-bottom:10px;
+}
+
+.register-btn{
+    margin-top:20px;
+    border:none;
+    padding:18px;
+
+    background:
+    linear-gradient(
+    90deg,
+    #6B4EFF,
+    #E34FD7
+    );
+
+    color:white;
+    font-size:18px;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.divider{
+    text-align:center;
+    margin:25px 0;
+}
+
+.google-btn{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    background:white;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+.login-link{
+    text-align:center;
+    margin-top:25px;
+}
+
+.login-link a{
+    color:#6B4EFF;
+    text-decoration:none;
+    font-weight:600;
+}
+
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.left-panel,
+.right-panel{
+    width:100%;
+}
+
+.left-panel h1{
+    font-size:40px;
+}
+
+}

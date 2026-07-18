@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Calendar</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-square-check"></i>
+            <span>TaskFlow</span>
+        </div>
+
+        <ul>
+
+            <li onclick="window.location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="window.location.href='mytasks.html'">
+                <i class="fa-solid fa-list-check"></i>
+                My Tasks
+            </li>
+
+            <li onclick="window.location.href='addtask.html'">
+                <i class="fa-solid fa-plus"></i>
+                Add Task
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-calendar"></i>
+                Calendar
+            </li>
+
+            <li onclick="window.location.href='settings.html'">
+    <i class="fa-solid fa-gear"></i>
+    Settings
+</li>
+
+        </ul>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main">
+
+        <div class="topbar">
+
+            <div>
+                <h1>Task Calendar 📅</h1>
+                <p>View all months of the selected year.</p>
+            </div>
+
+        </div>
+
+        <div style="padding:20px;">
+
+            <br><br>
+            <div class="calendar-box">
+
+    <div class="calendar-header">
+
+        <button onclick="prevMonth()">
+            ◀
+        </button>
+
+        <h2 id="monthYear"></h2>
+
+        <button onclick="nextMonth()">
+            ▶
+        </button>
+
+    </div>
+
+    <div id="calendarGrid"></div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function generateCalendar(){
+
+    const year =
+    document.getElementById("yearSelect").value;
+
+    const months = [
+
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+
+    ];
+
+    let output = "";
+
+    months.forEach(month => {
+
+        output += `
+        <div style="
+            background:white;
+            padding:20px;
+            width:220px;
+            border-radius:12px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+        ">
+
+            <h3>${month}</h3>
+
+            <p>Year: ${year}</p>
+
+            <i class="fa-solid fa-calendar-days"
+            style="
+            font-size:40px;
+            color:#6c63ff;
+            "></i>
+
+        </div>
+        `;
+    });
+
+    document.getElementById(
+        "calendarContainer"
+    ).innerHTML = output;
+}
+
+generateCalendar();
+
+</script>
+
+<script src="calendar.js"></script>
+
+</body>
+</html>
